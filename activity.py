@@ -35,7 +35,6 @@ while cap.isOpened():
                 handedness= handedness_info.classification[0].label
                 gesture=detect_gesture
                 (hand, handedness)
-                print(f"DEBUG: Hand: {handedness}, Gesture: {gesture}")
                 mp_drawing.draw_landmarks(img, hand, mp_hands.HAND_CONNECTIONS)
                 if (time.time() - last_scroll) > SCROLL_DELAY:
                     if gesture=="scroll_up": pyautogui.scroll(SCROLL_SPEED)
